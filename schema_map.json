@@ -1,0 +1,24 @@
+{
+  "tables": [
+    {
+      "id": 0,
+      "name": "order_items",
+      "description": "Table: order_items, Columns: id (INTEGER), order_id (INTEGER), product_id (INTEGER), quantity (INTEGER)"
+    },
+    {
+      "id": 1,
+      "name": "orders",
+      "description": "Table: orders, Columns: id (INTEGER), user_id (INTEGER), date (TEXT), amount (REAL)"
+    },
+    {
+      "id": 2,
+      "name": "products",
+      "description": "Table: products, Columns: id (INTEGER), name (TEXT), price (REAL), category (TEXT)"
+    },
+    {
+      "id": 3,
+      "name": "users",
+      "description": "Table: users, Columns: id (INTEGER), name (TEXT), join_date (TEXT)"
+    }
+  ]
+}
